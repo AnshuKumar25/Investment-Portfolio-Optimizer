@@ -1,0 +1,9 @@
+ticker,name,cost,expected_return,risk
+ALPHA,Alpha Corp,10000,2800,0.2
+BETA,Beta Ltd,20000,5200,0.35
+GAMMA,Gamma Energy,15000,4000,0.25
+DELTA,Delta Health,25000,7000,0.4
+EPSILON,Epsilon Tech,30000,9000,0.5
+ZETA,Zeta Foods,12000,2600,0.18
+THETA,Theta Bank,18000,4300,0.3
+IOTA,Iota Infra,22000,6000,0.32
